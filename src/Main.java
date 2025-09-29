@@ -20,12 +20,19 @@ public class Main {
         // creation de plusieurs animal en utilsant constructeur
         Animal lion2=new Animal("animalfamily","lola",5,false);
         Animal lion3=new Animal("lionn4","koki",7,true);
+        Animal tigre = new Animal("tigre", "Tigrou", 4, true);
+        Animal chat = new Animal("chat", "Mimi", 2, false);
+
         myzoo.displayZoo();
         System.out.println(myzoo);
        // System.out.println(myzoo.toString());
         System.out.println(lion);
+        System.out.println("ajout simba" + myzoo.addAnimal(lion2));
+        System.out.println("search aniaml" + myzoo.searchAnimal(lion));
+        System.out.println("search aniaml" + myzoo.searchAnimal(lion2));
 
-
+        myzoo.addAnimal(tigre);
+        myzoo.addAnimal(chat);
     }
 }
 
